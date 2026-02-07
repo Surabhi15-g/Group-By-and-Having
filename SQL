@@ -1,0 +1,5 @@
+SELECT department, COUNT(*)
+FROM students
+WHERE marks > 60
+GROUP BY department
+HAVING COUNT(*) > 1;
